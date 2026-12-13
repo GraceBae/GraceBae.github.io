@@ -240,3 +240,13 @@ h3.group { font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; c
 
 /* Reference typography: Lato 16px / 1.4 */
 p, li, td { line-height: 1.4; }
+
+/* Compact LinkedIn block */
+.li-card { display: flex; gap: 32px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: #fff; border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px; margin: 0 0 48px; }
+.li-card-text p { margin: 0 0 12px; }
+.li-button { display: inline-block; font-weight: 700; font-size: 14px; color: #fff; background: var(--accent); padding: 8px 16px; border-radius: 999px; text-decoration: none; }
+.li-button:hover { background: var(--accent-dark); color: #fff; }
+.li-chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; max-width: 520px; }
+.li-chips-label { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.li-chip { font-size: 13px; padding: 4px 11px; border: 1px solid var(--rule); border-radius: 999px; color: var(--text); text-decoration: none; background: var(--paper); }
+.li-chip:hover { border-color: var(--accent); color: var(--accent); }
