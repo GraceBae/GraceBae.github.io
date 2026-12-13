@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | CARE AI Lab</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: #111827;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 24px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 10;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: #374151;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin: 0 0 16px;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-top: 52px;
+      margin-bottom: 20px;
+      color: #111827;
+    }
+
+    .muted {
+      color: #6b7280;
+      max-width: 900px;
+    }
+
+    .news-item {
+      border-bottom: 1px solid #e5e7eb;
+      padding: 18px 0;
+      max-width: 1000px;
+    }
+
+    .news-item strong {
+      color: #111827;
+    }
+
+    .news-item a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .news-item a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      padding: 36px 8%;
+      background: #111827;
+      color: #d1d5db;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #93c5fd;
+      text-decoration: none;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        display: block;
+      }
+
+      nav {
+        margin-top: 12px;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 14px;
+        display: inline-block;
+      }
+
+      h1 {
+        font-size: 38px;
+      }
+    }
+  
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+      margin: 24px 0 48px 0;
+    }
+    .gallery-item {
+      margin: 0;
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      background: #f3f4f6;
+    }
+    .gallery-item figcaption {
+      padding: 12px 16px 16px 16px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #374151;
+    }
+    .gallery-item figcaption span { color: #6b7280; }
+  
+    .gallery-item figcaption strong { display:block; color:#111827; }
+    .g-venue { display:block; color:#4338ca; font-size:13px; margin-top:4px; }
+    .g-detail { display:block; color:#6b7280; font-size:13px; margin-top:6px; font-style:italic; }
+    .g-nav { display:flex; flex-wrap:wrap; gap:10px; margin:24px 0 8px; }
+    .g-nav a { font-size:14px; padding:6px 14px; border:1px solid #c7d2fe; border-radius:999px; color:#3730a3; text-decoration:none; background:white; }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">CARE AI Lab</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#highlights">Highlights</a>
+      <a href="index.html#research">Research</a>
+      <a href="index.html#projects">Systems</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#people">People</a>
+      <a href="news.html">News</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#join">Join Us</a>
+    </nav>
+  </header>
+
+  <section>
+    <h1>Gallery</h1>
+    <p class="muted">Paper and poster presentations, talks, milestones, and life in the CARE AI Lab.</p>
+    <div class="g-nav"><a href="#g0">Paper Presentations</a><a href="#g1">Poster Presentations</a><a href="#g2">Invited Talks, Seminars &amp; Lightning Talks</a><a href="#g3">Workshops, Awards &amp; Service</a><a href="#g4">Milestones</a><a href="#g5">Research in Action</a><a href="#g6">Lab Life</a></div>
+
+    <h2 id="g0">Paper Presentations</h2>
+    <p class="muted">Talks presenting peer-reviewed papers at conferences.</p>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="images/gallery/abc2025-anthony-talk.jpg" alt="Anthony Ford presents sleep-quality prediction" loading="lazy">
+        <figcaption>
+          <strong>Anthony Ford presents sleep-quality prediction</strong><span class="g-venue">ABC 2025 · Al Ain, UAE · April 2025</span><span class="g-detail">“Unraveling the Sandman’s Mystery: Predicting and Explaining Sleep Quality Over Eight Years”</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/abc2025-anthony-qa.jpg" alt="Audience Q&amp;A on long-term sleep sensing" loading="lazy">
+        <figcaption>
+          <strong>Audience Q&amp;A on long-term sleep sensing</strong><span class="g-venue">ABC 2025 · Al Ain, UAE · April 2025</span><span class="g-detail">Questions on combining sleep data with other sensors and on privacy</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/abc2024-tongze-talk.jpg" alt="Tongze Zhang presents explainable clinical decision support" loading="lazy">
+        <figcaption>
+          <strong>Tongze Zhang presents explainable clinical decision support</strong><span class="g-venue">ABC 2024 · Kitakyushu, Japan</span><span class="g-detail">“Exploring Algorithmic Explainability: Generating Explainable AI Insights for Personalized Clinical Decision Support Focused on Cannabis Intoxication in Young Adults” · Best Paper Candidate</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/abc2024-rahul-pupilsense.jpg" alt="Rahul Islam presents PupilSense" loading="lazy">
+        <figcaption>
+          <strong>Rahul Islam presents PupilSense</strong><span class="g-venue">ABC 2024 · Kitakyushu, Japan</span><span class="g-detail">“PupilSense: Detection of Depressive Episodes Through Pupillary Response in the Wild”</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/abc2024-rahul-related-work.jpg" alt="PupilSense: prior systems for estimating pupillary response" loading="lazy">
+        <figcaption>
+          <strong>PupilSense: prior systems for estimating pupillary response</strong><span class="g-venue">ABC 2024 · Kitakyushu, Japan</span><span class="g-detail">From Rahul Islam’s talk</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/ubicomp2023-rahul-talk.jpg" alt="Rahul Islam presents an affective mobile framework for conversational agents" loading="lazy">
+        <figcaption>
+          <strong>Rahul Islam presents an affective mobile framework for conversational agents</strong><span class="g-venue">Generative AI for Pervasive Computing Symposium (GenAI4PC), organized by Google · UbiComp/ISWC 2023 · Cancún · October 9, 2023</span><span class="g-detail">“Revolutionizing Mental Health Support: An Innovative Affective Mobile Framework for Dynamic, Proactive, and Context-Adaptive Conversational Agents”</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="g1">Poster Presentations</h2>
+    <p class="muted">Posters and demos at conferences and symposia.</p>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="images/gallery/bhi2025-melik.jpg" alt="Melik Ozolcer presents SePA" loading="lazy">
+        <figcaption>
+          <strong>Melik Ozolcer presents SePA</strong><span class="g-venue">IEEE BHI 2025 · Atlanta · October 2025</span><span class="g-detail">“SePA: A Search-Enhanced Predictive Agent for Personalized Health Coaching” · NSF-EMBS-Google NextGen Scholar Recognition</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/bhi2025-poster-session.jpg" alt="Poster session at IEEE BHI 2025" loading="lazy">
+        <figcaption>
+          <strong>Poster session at IEEE BHI 2025</strong><span class="g-venue">IEEE BHI 2025 · Atlanta · October 2025</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/bhi2024-tongze-poster.jpg" alt="Tongze Zhang and Dr. Bae at their poster" loading="lazy">
+        <figcaption>
+          <strong>Tongze Zhang and Dr. Bae at their poster</strong><span class="g-venue">IEEE BHI 2024 · Houston · November 13, 2024</span><span class="g-detail">“Explainable and Emotionally Intelligent AI-Based Clinical Decision Support with LLMs”</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/ubicomp-health-2026-tongze-poster.jpg" alt="Tongze Zhang presents multi-perspective chain-of-thought reasoning" loading="lazy">
+        <figcaption>
+          <strong>Tongze Zhang presents multi-perspective chain-of-thought reasoning</strong><span class="g-venue">UbiComp &amp; Health Symposium 2026 · NYU Tandon · June 12, 2026</span><span class="g-detail">“Multi-Perspective Chain-of-Thought Reasoning for AI-Assisted Shared Decision Support in Cannabis-Related Care: A Simulation-Based Expert Evaluation”</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/nextgen-symposium-2024.jpg" alt="Lab members at the Next-Gen Healthcare Innovators Symposium" loading="lazy">
+        <figcaption>
+          <strong>Lab members at the Next-Gen Healthcare Innovators Symposium</strong><span class="g-venue">Semcer Center for Healthcare Innovation, Stevens · September 20, 2024</span><span class="g-detail">Posters on FacePsy (Rahul Islam), explainable clinical decision support (Tongze Zhang), and LLM health insights from wearable data (Melik Ozolcer)</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/nextgen-symposium-2024-posters.jpg" alt="Poster hall at the Next-Gen Healthcare Innovators Symposium" loading="lazy">
+        <figcaption>
+          <strong>Poster hall at the Next-Gen Healthcare Innovators Symposium</strong><span class="g-venue">Stevens · September 2024</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/siai-poster.jpg" alt="Student poster presentation" loading="lazy">
+        <figcaption>
+          <strong>Student poster presentation</strong><span class="g-venue">Stevens Institute for Artificial Intelligence</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/rice-health-data-posters.jpg" alt="Posters at a health data workshop" loading="lazy">
+        <figcaption>
+          <strong>Posters at a health data workshop</strong><span class="g-venue">Rice University</span><span class="g-detail">Dr. Bae gave the seminar “Towards Responsible Digital Therapeutics for Health Risk Prevention” at Rice on November 14, 2024</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="g2">Invited Talks, Seminars &amp; Lightning Talks</h2>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="images/gallery/ubicomp-health-2026-anlan.jpg" alt="Anlan Dong’s lightning talk" loading="lazy">
+        <figcaption>
+          <strong>Anlan Dong’s lightning talk</strong><span class="g-venue">UbiComp &amp; Health Symposium 2026 · NYU Tandon · June 12, 2026</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/women-sse-anind-dey.jpg" alt="Anind Dey speaks at Women@SSE" loading="lazy">
+        <figcaption>
+          <strong>Anind Dey speaks at Women@SSE</strong><span class="g-venue">Women@SSE seminar series, organized by Dr. Bae · Stevens</span><span class="g-detail">Anind K. Dey, Dean of the Information School, University of Washington</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/invited-speaker-yuuki.jpg" alt="Invited speaker Yuuki visits the lab" loading="lazy">
+        <figcaption>
+          <strong>Invited speaker Yuuki visits the lab</strong><span class="g-venue">Stevens</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="g3">Workshops, Awards &amp; Service</h2>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="images/gallery/chi2024-honorable-mention.jpg" alt="CHI 2024 Best Paper Honorable Mention" loading="lazy">
+        <figcaption>
+          <strong>CHI 2024 Best Paper Honorable Mention</strong><span class="g-venue">ACM CHI 2024 · Honolulu</span><span class="g-detail">“S-ADL: Exploring Smartphone-based Activities of Daily Living to Detect Blood Alcohol Concentration in a Controlled Environment,” with Hansoo Lee and Uichin Lee (KAIST)</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/xai-for-u-2025.jpg" alt="XAI for U 2025 workshop, co-organized by Dr. Bae" loading="lazy">
+        <figcaption>
+          <strong>XAI for U 2025 workshop, co-organized by Dr. Bae</strong><span class="g-venue">UbiComp/ISWC 2025 · Espoo, Finland · October 2025</span><span class="g-detail">2nd International Workshop on Explainable AI for Ubiquitous, Pervasive and Wearable Computing</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/session-chair.jpg" alt="Dr. Bae chairs a paper session" loading="lazy">
+        <figcaption>
+          <strong>Dr. Bae chairs a paper session</strong><span class="g-venue">ACM CHI</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/chi-mentoring.jpg" alt="Mentoring at CHI" loading="lazy">
+        <figcaption>
+          <strong>Mentoring at CHI</strong><span class="g-venue">ACM CHI</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/abc2026-group.jpg" alt="Group photo with the ABC 2026 organizers" loading="lazy">
+        <figcaption>
+          <strong>Group photo with the ABC 2026 organizers</strong><span class="g-venue">ABC 2026</span><span class="g-detail">The lab presented papers on chain-of-thought reasoning for Alzheimer’s assessment and on machine-learning diagnosis of autoimmune diseases</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/abc2025-tongze-anthony.jpg" alt="Tongze Zhang and Anthony Ford at ABC 2025" loading="lazy">
+        <figcaption>
+          <strong>Tongze Zhang and Anthony Ford at ABC 2025</strong><span class="g-venue">ABC 2025 · Al Ain, UAE · April 2025</span><span class="g-detail">Tongze’s AXAI-CDSS received the Excellent Paper Award</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="g4">Milestones</h2>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="images/gallery/rahul-defense.jpg" alt="Rahul Islam defends his dissertation" loading="lazy">
+        <figcaption>
+          <strong>Rahul Islam defends his dissertation</strong><span class="g-venue">Stevens · 2024</span><span class="g-detail">“A Novel Scalable, Low-Burden, and Privacy-Preserving Affective Mobile Sensing System for Mental Health Monitoring in Real-World Settings”</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/rahul-hooding.jpg" alt="Rahul’s doctoral hooding ceremony" loading="lazy">
+        <figcaption>
+          <strong>Rahul’s doctoral hooding ceremony</strong><span class="g-venue">Stevens · 2024</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/tongze-graduation.jpg" alt="Dr. Tongze Zhang graduates" loading="lazy">
+        <figcaption>
+          <strong>Dr. Tongze Zhang graduates</strong><span class="g-venue">Stevens · 2026</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/melik-proposal.jpg" alt="Melik Ozolcer passes his Ph.D. proposal" loading="lazy">
+        <figcaption>
+          <strong>Melik Ozolcer passes his Ph.D. proposal</strong><span class="g-venue">Stevens</span><span class="g-detail">On studying analytical initiative in AI agents experimentally</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/melik-qualifying-exam.jpg" alt="Melik’s qualifying exam" loading="lazy">
+        <figcaption>
+          <strong>Melik’s qualifying exam</strong><span class="g-venue">Stevens</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/celebration-cake.jpg" alt="Celebrating Tongze, Melik, and Anlan" loading="lazy">
+        <figcaption>
+          <strong>Celebrating Tongze, Melik, and Anlan</strong>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="g5">Research in Action</h2>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="images/gallery/health-coaching-agent-prototyping.jpg" alt="Prototyping a personal health coaching agent" loading="lazy">
+        <figcaption>
+          <strong>Prototyping a personal health coaching agent</strong><span class="g-venue">Melik Ozolcer and lab members</span><span class="g-detail">Work that led to SePA</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/volleyball-field-study.jpg" alt="Wearable field study with Stevens volleyball" loading="lazy">
+        <figcaption>
+          <strong>Wearable field study with Stevens volleyball</strong><span class="g-detail">Basis for “Predicting Volleyball Season Performance Using Pre-Season Wearable Data and Machine Learning” (ABC 2025)</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/affinity-mapping.jpg" alt="Affinity mapping during qualitative analysis" loading="lazy">
+        <figcaption>
+          <strong>Affinity mapping during qualitative analysis</strong>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/eeg-setup.jpg" alt="Configuring a portable EEG study" loading="lazy">
+        <figcaption>
+          <strong>Configuring a portable EEG study</strong><span class="g-detail">Related to “Preference Detection Harnessing Low-Cost Portable Electroencephalography and Facial Behavior Markers” (CESUN 2023)</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/visitor-discussion.jpg" alt="Research discussion with a lab visitor" loading="lazy">
+        <figcaption>
+          <strong>Research discussion with a lab visitor</strong>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/visiting-scholars.jpg" alt="Visiting scholars at the lab" loading="lazy">
+        <figcaption>
+          <strong>Visiting scholars at the lab</strong>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="g6">Lab Life</h2>
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="images/gallery/lab-members.jpg" alt="Lab members in the CARE AI Lab" loading="lazy">
+        <figcaption>
+          <strong>Lab members in the CARE AI Lab</strong>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/waterfront-group.jpg" alt="Lab members and guests on the Hoboken waterfront" loading="lazy">
+        <figcaption>
+          <strong>Lab members and guests on the Hoboken waterfront</strong>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/bhi2025-reunion.jpg" alt="Lab reunion at IEEE BHI 2025" loading="lazy">
+        <figcaption>
+          <strong>Lab reunion at IEEE BHI 2025</strong><span class="g-venue">Atlanta · October 2025</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/ubicomp2023-rahul-bae.jpg" alt="Rahul and Dr. Bae at UbiComp 2023" loading="lazy">
+        <figcaption>
+          <strong>Rahul and Dr. Bae at UbiComp 2023</strong><span class="g-venue">Cancún · October 2023</span>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/lab-lunch.jpg" alt="Lab lunch" loading="lazy">
+        <figcaption>
+          <strong>Lab lunch</strong>
+        </figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/gallery/data-mining-class.jpg" alt="Data Mining and Machine Learning class" loading="lazy">
+        <figcaption>
+          <strong>Data Mining and Machine Learning class</strong><span class="g-venue">Taught by Dr. Bae · Stevens</span>
+        </figcaption>
+      </figure>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>
+      © 2026 CARE AI Lab · Stevens Institute of Technology
+    </p>
+
+    <p>
+      Human-Centered AI · Digital Health · Explainable AI · Mobile Sensing · Affective Computing
+    </p>
+
+    <p>
+      <a href="index.html">Home</a> ·
+      <a href="https://scholar.google.com/citations?hl=en&user=2-zflUgAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Google Scholar</a> ·
+      <a href="https://github.com/stevenshci" target="_blank">GitHub</a> ·
+      <a href="mailto:sbae@stevens.edu">Contact</a>
+    </p>
+  </footer>
+
+</body>
+</html>
