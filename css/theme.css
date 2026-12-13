@@ -119,3 +119,10 @@ footer a { color: #f5f5f4; }
   .people-img.lg { width: 140px; height: 140px; }
   .people-img.director { width: 160px; height: 160px; }
 }
+
+/* LinkedIn embeds */
+.li-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; align-items: start; margin: 24px 0 56px; }
+.li-post { background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 14px; }
+.li-post iframe { width: 100%; max-width: 504px; display: block; margin: 0 auto; border: 0; }
+.li-date { display: block; font-size: 13px; color: var(--accent); font-weight: 600; margin-bottom: 10px; }
+.li-open { display: inline-block; margin-top: 10px; font-size: 14px; }
