@@ -114,6 +114,34 @@
         font-size: 38px;
       }
     }
+  
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+      margin: 24px 0 48px 0;
+    }
+    .gallery-item {
+      margin: 0;
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      background: #f3f4f6;
+    }
+    .gallery-item figcaption {
+      padding: 12px 16px 16px 16px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #374151;
+    }
+    .gallery-item figcaption span { color: #6b7280; }
   </style>
 </head>
 
@@ -129,6 +157,7 @@
       <a href="index.html#publications">Publications</a>
       <a href="index.html#people">People</a>
       <a href="news.html">News</a>
+      <a href="news.html#gallery">Gallery</a>
       <a href="index.html#join">Join Us</a>
     </nav>
   </header>
@@ -143,6 +172,51 @@
 
 
     <h2>Recent News</h2>
+
+    <div class="news-item">
+      <strong>Paper accepted at IEEE ICDM 2026.</strong><br>
+      “ARISE: Evidence-Grounded Aspect-Based Sentiment Analysis of Student Feedback on College Mental Health Support” was accepted to the 2026 IEEE International Conference on Data Mining (ICDM), November 12–15, 2026 (acceptance rate 19.9%).
+    </div>
+
+    <div class="news-item">
+      <strong>Anlan Dong presented at XAI for U 2026.</strong><br>
+      Anlan presented “Not All Leaks Are Equal: Toward Transparent Clinical AI Through an Inspectable, Severity-Weighted Privacy Breach Benchmark” at the XAI for U workshop, UbiComp/ISWC 2026 in Shanghai, October 12, 2026.
+    </div>
+
+    <div class="news-item">
+      <strong>Welcome Chukwuemeka Ugwu.</strong><br>
+      Chukwuemeka joined the CARE AI Lab as a Ph.D. student in Systems Engineering in September 2026, after a summer research internship with the lab.
+    </div>
+
+    <div class="news-item">
+      <strong>Congratulations, Dr. Tongze Zhang!</strong><br>
+      Tongze completed his Ph.D. in Systems Engineering in 2026, with a dissertation connecting passive sensing with explainable, emotion-adaptive clinical decision support. He now builds multimodal AI systems as an AI researcher at CATL.
+    </div>
+
+    <div class="news-item">
+      <strong>Two posters at the UbiComp &amp; Health Symposium 2026.</strong><br>
+      Tongze Zhang presented multi-perspective chain-of-thought reasoning for AI-assisted shared decision support in cannabis-related care, and Chukwuemeka Ugwu presented agentic AI for dementia care, at NYU Tandon on June 12, 2026.
+    </div>
+
+    <div class="news-item">
+      <strong>Two inaugural Semcer CHI AIMS seed grants.</strong><br>
+      In May 2026 the lab received two inaugural seed grants from the Semcer Center for Healthcare Innovation, on vascular–cognitive biomarkers of early neurodegeneration and on neuromuscular and behavioral biomarkers of mobility decline.
+    </div>
+
+    <div class="news-item">
+      <strong>Two papers at ABC 2026.</strong><br>
+      Tongze Zhang’s paper on chain-of-thought reasoning with LLMs for clinical Alzheimer’s disease assessment, and a machine-learning approach to diagnosing autoimmune diseases led by Sania Nemade and Yuktha Ramesh Gowda, appear at the 2026 International Conference on Activity and Behavior Computing.
+    </div>
+
+    <div class="news-item">
+      <strong>Welcome Sania Nemade and Yuktha Ramesh Gowda.</strong><br>
+      Sania and Yuktha joined the lab as graduate researchers in Spring 2026 and are building Causal Studio, which uses causal models and proactive LLM agents to turn everyday observational data into personal health insights.
+    </div>
+
+    <div class="news-item">
+      <strong>Dr. Bae named Workshop Co-Chair for UbiComp/ISWC 2027.</strong><br>
+      After serving as Web Co-Chair for UbiComp/ISWC 2026, Dr. Bae will serve as Workshop Co-Chair for UbiComp/ISWC 2027.
+    </div>
 
     <div class="news-item">
       <strong>Tongze Zhang’s paper is now published in JMIR Human Factors.</strong><br>
@@ -196,6 +270,73 @@
       <a href="https://ubicomp-mental-health.github.io/" target="_blank">Mental Health: From Research to Practice in Mental Healthcare and
       <a href="https://ubicomp-xai.github.io/ubicomp25-xai/" target="_blank">XAI for U: Explainable AI for Ubiquitous, Pervasive, and Wearable Computing</a>.
       On October 17, 2025, she also participated in the annual IMWUT Editorial Board meeting.
+    </div>
+
+    <h2 id="gallery">Gallery</h2>
+
+    <p class="muted">Talks, awards, media coverage, and lab life.</p>
+
+    <div class="gallery">
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72tNvIdX5qGa3ksPFAtqLX-EYs87CTBIbw2iRw76RKdWB6HXjiQy0DAjbFO7dbrSHYAEW9Wzce5uQxNxTTVD1Z89tam3m-KDocWKUgkz-L3TGB55W7r6VFgtjXC69hPWqe1vxA1lx5diBFs9U8koAaO6-yoVqqRbdXy3lgTD0IaWWQ1-GD7GuyoEWMxqORc=w1280" alt="Presentation to the New Jersey Cannabis Regulatory Commission" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Presentation to the New Jersey Cannabis Regulatory Commission</strong><br><span>August 2024</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72sCZgCRWfoaclWFJZvqip898erfIQNcSXCY7uMMbdLYLCibNq9yFLMXIRBAoL_F91OzfsMPGgJ1z-oWz3SCN3WagMctShdCQPIY3HyQ7MVfVIoIpjnj1pP8Go5BjLXffg_M8J4tjQx7QKZ3jCYcQazUR5mdMrBWXT7dZ_V3b6yLqij9Uswh4qmLOdbBbstC6bljMbZMHdgZn5ZHm6UECdtUMT7B8TWi5YZedWH_=w1280" alt="Student awards from the School of Systems and Enterprises" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Student awards from the School of Systems and Enterprises</strong><br><span>2024</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72slxguTq92RHyl9EiblV1tDknMK-RAeRb6iIUkOE8OoIsEtcWIzkAj1zN6pjhm-3PJDAjgrYFxvWQ6aQ0W_NCY5bG5IKCeQg9HDlZLnPZuitg4JbmbkvFYd4qU-rIcSPxwUW4wd0bGduKuScmYayEWf-cfJKaFUikIc20HZ0HJQ_gIVJaEEJdD9PSLHD2lVDGfO8RqRyZR2mJWVhxmamEgREr83uPUBtJBCJob6=w1280" alt="NIDA I4SUD program, Johns Hopkins University" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>NIDA I4SUD program, Johns Hopkins University</strong><br><span>October 2023</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72s5OHzrOq-yrbTIlQaB6_XRu3tMYZCneucKhqVx-kC0r4nO8kGWjsCWhArzqe3fSgB3ncIKzBoVzvE7KR04_S1quzg0pNuzK2H7yYXwpArS9Gezb40PWEieceGWJq4CvxTNV7wZr16WgVZ6ntJI7PEfqqMSY0TZbJ_wBvVk798r7hCViiZaC85gS7U2NuBNPCqI2x8I78kp9-Ph7Jg6Q8ot0VLUZNJXfu1f9qPqKx4=w1280" alt="Talk at the Generative AI for Pervasive Computing Symposium, UbiComp/ISWC" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Talk at the Generative AI for Pervasive Computing Symposium, UbiComp/ISWC</strong><br><span>October 2023</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72sWoyUJVCFf6TYSt2h6bzFexB6ko-mUvonHxJtT_zf8pC509bfqOdtZkTbsH1R08PbRRoo3LjoScW9Ez77_GCmFUx6rYrVRNq_q4iCRnp5A3x08ybZJxKy9XgIcbZtGfqevOEqjnkP627h5a1AejQV9tQsyN-Mkg5bry-VL00AeZRmvZLTxYwWiltIDjOhqqYZiyJC3t4cO0HN4AmORT8385mkpWif1QbipeYYFeHI=w1280" alt="Lab presentations at CESUN 2023" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Lab presentations at CESUN 2023</strong><br><span>November 2023</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72tJ-yKA4RYQxupw_x82m2fxTxFhbwgu9kfMZtM4tiGDwLl-NV-h1O5ocBPOL6FV3rEUkMqQuLBbmKNW8rExHyPfLuY_vUyIO8JUXs5gddgkCBBUnfzL_7UBP5zq9a2fYdzjpF7nCgK3bsMxPArUtpArLjYTNnhadpqki3dpHzJVq0NRwYF5oc5AIZTZOMmP5PldhQ5YUh7yNF4r0li5LkUu9uAh4kF_Xi1qKTms=w1280" alt="New Scientist covers our cannabis sensing research" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>New Scientist covers our cannabis sensing research</strong><br><span>October 2023</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72tDn--1navAQxJBiP6Bk750JePBrikbDz385crJE5LwZJY1K1F1yWhUPzYJzalJXtW26lE1LdizP-bdCjq64nMn1VS5fuec2rar-Jl7ERaUWgAll5ituF15btIPgkWzTXi2TsX4GvVff86WD-Pp0fxCq_UihpPsq-8MaAPvjrfjjH0z5icWcexhBcombK41TbcGL9QkbT3yC0pHRWTJILtOqIgwagR71sraXOyCph0=w1280" alt="NIH U01 award" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>NIH U01 award</strong><br><span>August 2023</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72t6XuHBiSwf1zt5OK5-k7nE-x7xMX2Kjgr678puugkXzWEmUPgqRKxwzUgSBPUufK1VE_ax0RR45tdHU8geT61EogTrcw7uxXwXC7mLaDObmevIhoTH-rBhvzpb1hWaRnQ7VCARviODjdxgR2P-Osn8KRnKesD1ae2JhfnYSInJNfm5C8x1B-6p9VlP0TqnbSSjmWOebe68j5uAGVg45vvRZsPlSWtqX0usaB9vM98=w1280" alt="NIH R21 award" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>NIH R21 award</strong><br><span>September 2022</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72vFwaaQSEFQdflc1NWB26gfpqzkzAkUxTZKQ6GH2CpmggR5KRelPXFD9n7PMeY94vLpL_b12YydxqgJT-LPPYVoC8cRVOvVyspGEbP0SJlEELBHzXHWJutmeavtbNP7hWDnwh4ferD8Y_Airl4ZltLgNptFobgMJZE2-Tc4sQMrCOhBjh3V69lFGTwSi3dS-4pLAqA0bBCjo7mvh-6DkUOq-Pj1XadztU4MwA=w1280" alt="Panel at the Research Society on Alcoholism" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Panel at the Research Society on Alcoholism</strong><br><span>June 2022</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72sQIkmP2Lb8qNohbdEoB4agXYFVF5X8g-_2gQUCn6nS2lTtBV1MYk3RblKpME88IftMqOSGy2CXBJyWZQXZUYHe-ZgTY9x_gJeLbmNrLMjPi0Bhxbvh9RxxEuPiGBPKxHa71qymTwa856UT7qXkAUgEeNwiQZiFG6_cDLVHhLDBthu35CLyF-2cbx3eaJykTJVXOsd1vb_2bXBPGzllJdG-qEJori13XWC2mblW=w1280" alt="Invited talk at GIST" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Invited talk at GIST</strong><br><span>May 2022</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72toxSCJYTaiCEJG06IAVMdOgHnqTLDYnG7bX1-9tf20_goqjxTBv4a3h0nMDyQqanqSMTBcvXLv12qmn4nhb3plsKEC2RAuk3WV4wBbwchGfx0csU_wW_-au3vV9-4Ndu47bT5J5LoKlaIEBcIYdsaPFm7P5rVUj4vcqb7f4ht_pRQW5zkvT7jcpD4sZGVt-bV1BLYOdguJGJJNSGR70kM_UsW7CGioQ_Lj5_HX=w1280" alt="SSE Dean’s Research Incentive Award" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>SSE Dean’s Research Incentive Award</strong><br><span>April 2022</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72tMsnPeN4YJHw9VmEen1xIDCbSBEa5HBnQx0pjy5T2bBbn2bdMevN_WUmRl36MfpZZFWVUC0Dbt3wWa8KyUYqp0xip_0-FJU3bmIXXuxxpRcHm6GsP5UbMd0ZlewxfG0r0I9yFxQDqB9SxBCjwCv-b_FpedPh0bHfxjs5_9DlM8GpScTDxKfVIHhWKmp44inrh97JjaskYM3rRG6jASMhUTOtMojp0Diw_F_FMl=w1280" alt="Workshop paper at the CHI 2022 Future of Emotion workshop" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Workshop paper at the CHI 2022 Future of Emotion workshop</strong><br><span>April 2022</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72t9luSyCeURSfmKEWS4BXyuN-EQKLcSI9z-UxIi_nLVWPRYlKt-90B3PCQVw90LR2TCHyeCIoSiE6Kuw-3azC_aQea0JMypivvtVoh3WXBIdTsQPwS3sEkNk1RI5lAyPuIjrBrjSZFGrhAimFSYzB-zPENi4OuSiYpfhgUhrbnJhIfTnOLjx_LAuOQP0oeiHIwIC6UucvTjHxUC9i72vnQuomqHnkP9vILePU_pQCA=w1280" alt="Forbes covers our smartphone sensing research" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Forbes covers our smartphone sensing research</strong><br><span>September 2021</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/AMxu72vpHxWrRAb7Kz_dSMiFTL_Xhqjn13A66u814AjFwO75i87gGyJYklVuyxfxVYF3jsMsBt9hBVpJHwJW9eDjSJ_wOMUusRIqPHkkBDoa7jmhIvxgqZBf-X5Vfvoolr-8z89SNyfBMK6SrfNCtsPeRoND0Fe1aoSIDCUQBM4aoAt41gfC23FnmCOPO191wJCTf2zdYmZlS_GrgrO0J9-DrwM8mdBqNU-lzkDXA78LVig=w1280" alt="Stevens feature on cannabis-detection research" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Stevens feature on cannabis-detection research</strong><br><span>September 2021</span></figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://sites.google.com/sitesv-images-rt/APXyLQfehtHq5hidVb_gt3_qvGbVWHDHgNxbfz6MkzV8nqeNNVSnj4Fcm0EXIwPdg4sH6VCjAP5ZLmHr1nCgK368JxJfRHyRqAiXyN5IKt5Q7BuiE4UwVlgI0YfsEr-D8zSSUtWGomxa_ax_s08DI5IbxqxQHtUFLPJ_zCFptz3Nji7WbxA9HXu6vFCt8nTnqkfGnragz9EEMV7kJbJgnnmcptNUqFkNV13HDHyq0AQHYog=w1280" alt="Lab life: a birthday celebration" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove();">
+        <figcaption><strong>Lab life: a birthday celebration</strong></figcaption>
+      </figure>
     </div>
 
     <h2>Media Coverage</h2>
