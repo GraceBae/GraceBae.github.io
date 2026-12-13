@@ -46,20 +46,8 @@
       background: linear-gradient(135deg, #f8fafc, #eef2ff);
     } */
     .hero {
-      padding: 110px 8% 95px;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(248,250,252,0.98) 0%,
-          rgba(248,250,252,0.92) 42%,
-          rgba(248,250,252,0.55) 68%,
-          rgba(248,250,252,0.25) 100%
-        ),
-        url("images/hero-ai-1.jpg");
-    
-      background-size: cover;
-      background-position: center right;
-      background-repeat: no-repeat;
+      padding: 100px 8% 90px;
+      background: linear-gradient(135deg, #f8fafc, #eef2ff);
     }
     
     /* .hero-container {
@@ -71,7 +59,11 @@
     } */
 
     .hero-container {
-     max-width: 760px;
+      max-width: 1240px;
+      display: flex;
+      align-items: center;
+      gap: 56px;
+      flex-wrap: wrap;
     }
     
     .hero-text {
@@ -80,8 +72,15 @@
     }
     
     .hero-image {
-      flex: 0 0 320px;
+      flex: 0 1 480px;
+      margin: 0;
       text-align: center;
+    }
+
+    .hero-image figcaption {
+      font-size: 14px;
+      color: #6b7280;
+      margin-top: 12px;
     }
     
     /* .hero-image img {
@@ -323,6 +322,11 @@
       <a class="button secondary" href="#projects">Open-Source Systems</a>
       <a class="button secondary" href="news.html">News</a>
     </div>
+
+    <figure class="hero-image">
+      <img src="images/hero-lab.jpg" alt="CARE AI Lab members on the Hoboken waterfront">
+      <figcaption>CARE AI Lab members on the Hoboken waterfront</figcaption>
+    </figure>
   </div>
 </section>
 
