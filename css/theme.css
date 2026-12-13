@@ -99,7 +99,7 @@ section[style*="#eef2ff"], section[style*="#f9fafb"] { background: var(--paper) 
 
 .people-img { border: 1px solid var(--rule); }
 .people-img.lg { width: 168px; height: 168px; margin-bottom: 20px; }
-.people-img.director-img { width: 200px; height: 200px; margin-bottom: 20px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
+.people-img.director-img { width: 168px; height: 168px; margin-bottom: 20px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; }
 
 .news-item strong { color: var(--ink); }
 .news-item a { color: var(--accent); }
@@ -117,7 +117,7 @@ footer a { color: #f5f5f4; }
   .hero h1 { font-size: 36px; }
   h2 { font-size: 27px; }
   .people-img.lg { width: 140px; height: 140px; }
-  .people-img.director-img { width: 160px; height: 160px; }
+  .people-img.director-img { width: 140px; height: 140px; }
 }
 
 
